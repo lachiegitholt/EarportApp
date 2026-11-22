@@ -31,8 +31,11 @@ jobs:
           # The newest published release (drafts are left alone), by when it
           # was published: created_at is the tag's commit date, and every beta
           # tags the same commit here, so it can't tell them apart.
+          # Not the "stable" release: that one only carries the stable update
+          # feed (latest.json), is created while a full release is still a
+          # draft, and must stay a pre-release so it is never "latest".
           newest=$(gh api "repos/$REPO/releases?per_page=20" \
-            --jq '[.[] | select(.draft == false)] | sort_by(.published_at) | last | .tag_name')
+            --jq '[.[] | select(.draft == false and .tag_name != "stable")] | sort_by(.published_at) | last | .tag_name')
           if [ -z "$newest" ] || [ "$newest" = "null" ]; then
             echo "No published release yet."
             exit 0
