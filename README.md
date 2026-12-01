@@ -11,7 +11,7 @@ with your MP3 player, swim headphones, USB stick or phone.
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-4a6852?style=for-the-badge)](https://github.com/lachiegitholt/EarportApp/releases/latest/download/Earport-setup.exe)
 
-<sub>Windows 10 or 11 · 64-bit · Free beta · <a href="../../releases">All versions</a></sub>
+<sub>Windows 10 or 11 · 64-bit · Free · <a href="../../releases">All versions</a></sub>
 
 </div>
 
@@ -48,7 +48,7 @@ No account, no tracking and no subscription. Everything stays on your computer.
 3. **Sync.** Earport copies what's new, converts what the device can't play, and removes only what it put there.
 
 > [!NOTE]
-> This is a beta. Keep a backup of any music you can't replace.
+> Keep a backup of any music you can't replace.
 
 ## Questions
 

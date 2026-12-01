@@ -44,8 +44,8 @@ to this licence. If you don't agree, don't install or use Earport.
    and install it. Updates are covered by this licence unless they come with
    a different one.
 
-7. Beta software. Earport is a beta release. It may contain bugs, may change
-   or lose features, and may stop being offered or supported at any time.
+7. No promise of support. Earport may contain bugs, may change or lose
+   features, and may stop being offered or supported at any time.
 
 8. Your files. Earport works with the music files and devices you point it
    at. Keep backups of anything you can't replace.
